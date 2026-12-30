@@ -87,7 +87,6 @@ ecns.cn
 shine.cn
 caixinglobal.com
 chinatoday.com.cn
-english.www.gov.cn
 xinhuanet.com
 china.org.cn
 channelnewsasia.com
